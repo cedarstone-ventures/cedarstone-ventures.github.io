@@ -1,188 +1,41 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Deedwell: Books for Landlords and Vacation Rental Hosts</title>
-<meta name="description" content="Deedwell is an independent publisher of books for landlords and vacation rental hosts.">
-<style>
-:root{--g:#1d3a2c;--g2:#2b4f3d;--c:#f6f0e3;--c2:#ece3cf;--b:#b08a4f;--ink:#1b241f}
-*{box-sizing:border-box;margin:0}
-body{font:1.0625rem/1.65 Georgia,"Times New Roman",serif;color:var(--ink);background:var(--c)}
-a{color:inherit;text-underline-offset:.2em;text-decoration-color:var(--b)}
-a:focus-visible{outline:3px solid var(--b);outline-offset:3px}
-img{display:block;max-width:100%;height:auto}
-.w{width:min(68rem,100% - 2.5rem);margin:auto}
-.skip{position:absolute;left:-99em}.skip:focus{left:1rem;top:1rem;background:var(--c);padding:.5rem 1rem;z-index:9}
-header{background:var(--g);color:var(--c);border-bottom:3px solid var(--b)}
-.bar{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding:1rem 0}
-.logo{font-size:1.5rem;letter-spacing:.06em;text-decoration:none}
-.logo span{color:var(--b)}
-nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;padding:0;list-style:none;font:600 .8rem/2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
-.hero{display:grid;gap:2.5rem;padding:3rem 0 4rem}
-.k{font:600 .75rem system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--b)}
-h1,h2,h3{font-weight:400;line-height:1.15}
-h1{font-size:clamp(2.4rem,7vw,4.2rem);margin:.75rem 0 1.25rem}
-h1 em{color:var(--b)}
-h2{font-size:clamp(1.8rem,4.5vw,2.6rem);margin-bottom:1rem}
-h3{font-size:1.6rem;margin:.5rem 0}
-.hero p{max-width:32rem;color:#e4dccb}
-.art{justify-self:center;max-width:22rem;border:1px solid var(--b);padding:.6rem;background:var(--g2)}
-.btn{display:inline-block;margin:1.5rem .75rem 0 0;padding:.8rem 1.4rem;border:1px solid var(--b);font:600 .85rem system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
-.btn.p{background:var(--b);color:var(--g)}
-.btn:hover{background:var(--c);color:var(--g)}
-section{padding:4rem 0}
-.paths{display:grid;gap:1.5rem}
-.path{background:var(--c2);border-top:4px solid var(--g);padding:2rem}
-.path a{font-weight:700}
-.alt{background:#fbf8f1;border-block:1px solid var(--c2)}
-.book{display:grid;gap:2rem;align-items:center;padding:2.5rem 0}
-.book+.book{border-top:1px solid var(--b)}
-.book img{max-width:15rem;box-shadow:12px 12px 0 var(--g)}
-.links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:1rem;font:600 .95rem system-ui,sans-serif}
-.cat{background:var(--g);color:var(--c);text-align:center}
-footer{background:#132a1f;color:#c9c0ad;padding:2rem 0;font:.85rem system-ui,sans-serif}
-@media(min-width:48rem){
-.hero{grid-template-columns:1.2fr .8fr;align-items:center;padding:5rem 0}
-.paths{grid-template-columns:1fr 1fr}
-.book{grid-template-columns:15rem 1fr;gap:3.5rem}
-.book:nth-child(odd of .book){grid-template-columns:1fr 15rem}
-.book:nth-child(odd of .book) img{order:2;box-shadow:-12px 12px 0 var(--g)}
-}
-</style>
-<style>:root{--g:#173f2a;--g2:#24563a;--c:#f8f2df;--c2:#e9e0c4;--b:#6d8957;--ink:#183226}
-body{font-family:system-ui,sans-serif}
-header{background:var(--c);color:var(--g);border-bottom:2px solid var(--g)}
-.bar{padding:.8rem 0}.logo{font-weight:900;letter-spacing:-.04em}.logo span{color:var(--b)}
-nav ul{gap:.1rem .9rem;font-size:.68rem}
-.hero{padding:2rem 0 2.5rem;gap:1.5rem}
-h1,h2,h3{font-family:system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
-h1{font-size:clamp(2.5rem,11vw,4.8rem)}h1 em{color:var(--b);font-style:normal}
-.hero p{color:#355143}.k{color:#4f7045}
-.art{border:0;padding:0;background:none;border-radius:10rem 10rem .3rem .3rem;box-shadow:8px 8px 0 #cbd3ac}
-.btn{border:2px solid var(--g);border-radius:99px;margin-top:1rem}.btn.p{background:var(--g);color:var(--c)}.btn:hover{background:#dce3c4}
-section{padding:3rem 0}.paths{gap:1rem}.path{border:1px solid #bdc99e;border-top:6px solid var(--g);border-radius:.3rem;background:#f0e9d2;padding:1.4rem}
-.alt{background:#e9e4cf;border-color:#cad0b0}.book{gap:1.75rem}.book img{border-radius:6rem 6rem 0 0;box-shadow:8px 8px 0 #8da47a}
-.cat{background:var(--g)}footer{background:#102d1d}
-@media(min-width:48rem){.book:nth-child(odd of .book) img{box-shadow:-8px 8px 0 #8da47a}}</style><style>body{font-family:Georgia,"Times New Roman",serif;line-height:1.7}h1,h2,h3{text-wrap:balance}h1{max-width:13ch;font-size:clamp(2.35rem,8vw,4.5rem);line-height:1.04}h2{max-width:22ch}.hero p{max-width:34rem}.k{line-height:1.5}.logo,nav a,.btn,.links a,.path a,footer a{display:inline-flex;align-items:center;min-height:44px}nav a{padding-inline:.25rem}.btn{padding:.75rem 1.35rem}.path p:last-child{margin-top:.75rem}.book p{max-width:38rem}.book img{justify-self:center}.cat .k{color:#dce3c4}.btn:hover{color:var(--g)}a:focus-visible{outline-color:#8a5a19}@media(max-width:47.99rem){.bar{align-items:flex-start}.hero{padding-top:2.5rem}.art{max-width:18rem}.book{padding:2rem 0}.links{gap:.25rem 1rem}.btn{margin-right:.35rem}section{padding:2.75rem 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}} .art{width:100%;height:auto}.book img{height:auto}.logo{display:inline-flex;align-items:center;min-height:44px}nav a,.links a,footer a{min-height:44px;display:inline-flex;align-items:center}a:focus-visible{outline:3px solid currentColor;outline-offset:3px} .links a:focus-visible{outline-offset:0} main .k{color:#655020}.cat a.btn{background:#eed29b;color:#153424}footer a{margin-right:1em} .hero .btn{min-height:46px}.btn:hover{text-decoration:underline} @media(max-width:460px){.bar{gap:.15rem}.hero{gap:1.5rem;padding-block:1.7rem 2.5rem}nav ul{gap:.1rem .9rem}.btn{margin-top:.6rem}.hero .art{max-width:17rem}.book img{max-width:100%;width:min(65%,15rem)} .hero .btn{min-width:8rem}} </style><style>:root{--b:#4e683d}nav ul a{font-size:0.8rem} .alt,.cat{padding-inline:12px} .book img{box-shadow:0 3px 12px #192f211c} .hero .btn.p{background:#173f2a;color:#fff}</style><style>
-.collections{background:#f8f2df;padding:clamp(24px,4vw,58px) 0}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.plate{position:relative;display:flex;align-items:center;isolation:isolate;min-height:clamp(230px,22vw,315px);overflow:hidden;background:#102f21;color:#fcf3dd;text-decoration:none;padding:clamp(20px,2.6vw,42px);border:1px solid #7a784d}
-.plate::before{content:"";position:absolute;inset:7px;border:1px solid #bd9e5e66;pointer-events:none}
-.plate-copy{display:grid;gap:.75rem;width:56%;position:relative;z-index:1}
-.plate strong{font:normal clamp(27px,2.6vw,42px)/1.06 Georgia,serif;letter-spacing:-.035em}
-.plate-copy>span{font:normal 16px/1.4 Georgia,serif;color:#ede3c8;max-width:19ch}
-.plate i{font:600 12px/1.5 system-ui,sans-serif;color:#f4d399;margin-top:.45rem}.plate b{margin-left:4px}
-.object{position:absolute;right:3%;top:7%;height:86%;aspect-ratio:.59;pointer-events:none}.object img{position:absolute;max-width:none;width:auto;height:100%;display:block}
-.key img{height:163%;top:-50%;right:-11%;clip-path:polygon(68% 32%,76% 31%,81% 34%,82% 39%,89% 42%,95% 48%,94% 56%,88% 62%,78% 65%,78% 71%,75% 73%,79% 75%,76% 78%,79% 81%,76% 83%,77% 88%,71% 95%,65% 93%,65% 65%,55% 62%,50% 55%,50% 48%,55% 42%,65% 39%)}
-.door{aspect-ratio:.59}.door img{height:119%;top:-3%;left:50%;transform:translateX(-50%);mask-image:radial-gradient(ellipse 55% 62% at 50% 42%,#000 64%,transparent 100%);clip-path:inset(0 0 15% 0)}
-.lamplight{position:absolute;left:43%;top:55%;width:14%;height:5%;background:radial-gradient(ellipse,#ffe7a7 12%,#ffc86685 55%,transparent 75%);opacity:.2}
-.plate:hover i,.plate:focus-visible i{text-decoration:underline}.hosting:is(:hover,:focus-visible) .lamplight{opacity:.95}
-@media(prefers-reduced-motion:no-preference){.lamplight{transition:opacity .32s ease}}
-@media(max-width:760px){.pair{grid-template-columns:1fr}.plate{min-height:210px}.plate-copy{width:60%}.object{right:6%}}
-@media(prefers-reduced-motion:reduce),(hover:none){.hosting .lamplight{opacity:.65}}
-</style><style>
-#books{background:#fbf5e7;border:none;padding:clamp(40px,6vw,86px) 0}
-#books-h{max-width:none;font:500 clamp(32px,4.4vw,61px)/1.05 Georgia,serif;letter-spacing:-.045em;margin:0 0 32px}
-.shelf{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,60px)}
-.shelf .book{display:flex;flex-direction:column;align-items:stretch;padding:0;gap:23px;border:none;scroll-margin:18px}
-.cover-space{display:grid;place-items:center;min-height:260px;height:clamp(260px,27vw,355px);position:relative;background:#e9e3ce;border-bottom:2px solid #968968}
-#book-host .cover-space{background:#e3e8dd}
-.shelf .book .cover-space img{height:79%;width:auto;max-width:86%;object-fit:contain;border-radius:0;margin:auto;box-shadow:3px 7px 14px #23302338}
-.shelf .book>div:last-child{display:flex;flex-direction:column;flex:1}
-.shelf h3{font:500 clamp(25px,2.4vw,36px)/1.13 Georgia,serif;letter-spacing:-.035em;margin:.4rem 0 .6rem}
-.shelf .k{color:#42533c}.shelf p{max-width:40ch}.shelf .links{margin-top:auto;padding-top:.65rem;align-items:center;gap:4px 20px}
-.shelf .links a{font:600 .875rem/1.3 system-ui,sans-serif;min-height:44px}
-.shelf .links a:first-child{color:#18402a;text-decoration-thickness:1px;text-underline-offset:.32em}
-.shelf .links a:last-child{font-weight:500}.shelf .book:target .cover-space{border-bottom-color:#345a43}
-@media(max-width:690px){.shelf{grid-template-columns:1fr;gap:42px}.cover-space{height:235px;min-height:0}.shelf .book{gap:17px}#books-h{font-size:36px;margin-bottom:24px}.shelf .links{padding-top:4px}}
-</style><style>.shelf .book .cover-space img{position:absolute;inset:0;height:78%;width:auto;max-height:78%;max-width:80%;margin:auto}.shelf .book .cover-space{flex:none}</style><meta name="p:domain_verify" content="5f08ec59b8b4f5ebc0443f2bbaff87f0">
-<link rel="canonical" href="https://deedwell.co/">
-<meta name="theme-color" content="#f8f2df">
-<meta property="og:title" content="Deedwell · Books for landlords and vacation rental hosts">
-<meta property="og:description" content="Explore the Rental Property Record Book and Cabin Guest Book, including pages from each book.">
-<meta property="og:image" content="https://deedwell.co/assets/deedwell/street.webp">
-<meta property="og:type" content="website"><meta property="og:url" content="https://deedwell.co/">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://deedwell.co/#publisher","name":"Cedarstone Ventures LLC","url":"https://deedwell.co/","brand":{"@type":"Brand","name":"Deedwell"}}</script>
-<script>if (['#about','#alerts','#buy','#inside','#kit','#mk','#pages','#why'].includes(location.hash)) location.replace('/rental-property-record-book/'+location.search+location.hash)</script>
-<style>.publisher-note{box-sizing:border-box;width:100%;padding:12px 20px;text-align:center;font:normal .9rem/1.55 system-ui,sans-serif}.publisher-note a{color:inherit;text-decoration:underline}</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Site Retired</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #fafafa;
+      color: #444;
+    }
+    main {
+      text-align: center;
+      padding: 2rem;
+    }
+    h1 {
+      font-size: 1.125rem;
+      font-weight: 500;
+      margin: 0 0 0.5rem;
+      color: #222;
+    }
+    p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #666;
+    }
+  </style>
 </head>
-<body id="top">
-<a class="skip" href="#main">Skip to content</a>
-<header>
-<div class="w">
-<div class="bar">
-<a class="logo" href="#top">Deed<span>well</span></a>
-<nav aria-label="Primary"><ul>
-<li><a href="#book-landlord">Landlords</a></li>
-<li><a href="#book-host">Hosts</a></li>
-<li><a href="#books">Featured</a></li>
-<li><a href="https://deedwell.co/books/">Catalog</a></li>
-</ul></nav>
-</div>
-<div class="hero">
-<div>
-
-<h1>Books for <em>landlords</em> and vacation rental <em>hosts</em>.</h1>
-<p>Track a month of rent and expenses, or give cabin guests a place to leave their favorite memories.</p>
-<a class="btn p" href="#book-landlord">I'm a landlord</a>
-<a class="btn" href="#book-host">I'm a host</a>
-</div>
-<img class="art" src="/assets/deedwell/street.webp" srcset="/assets/deedwell/street-small.webp 440w, /assets/deedwell/street.webp 733w" sizes="(max-width: 460px) 272px, 352px" alt="Engraving of an open book whose pages rise into a street of houses" width="733" height="1100" fetchpriority="high">
-</div>
-</div>
-</header>
-<main id="main"><section id="collections" class="collections" aria-label="Choose a collection"><div class="w pair">
-<a class="plate ownership" href="#book-landlord"><span class="plate-copy"><strong>For landlords</strong><span>Rent, repairs and the year’s records.</span><i>Explore the book <b aria-hidden="true">→</b></i></span><span class="object key" aria-hidden="true"><img src="/assets/deedwell/house-key.webp" srcset="/assets/deedwell/house-key-shelf.webp 280w, /assets/deedwell/house-key.webp 600w" sizes="(max-width:760px) 195px, 280px" width="600" height="900" alt=""></span></a>
-<a class="plate hosting" href="#book-host"><span class="plate-copy"><strong>For hosts</strong><span>Help guests feel at home from the moment they arrive.</span><i>Explore the book <b aria-hidden="true">→</b></i></span><span class="object door" aria-hidden="true"><img src="/assets/deedwell/welcome-door.webp" srcset="/assets/deedwell/welcome-door-shelf.webp 230w, /assets/deedwell/welcome-door.webp 600w" sizes="(max-width:760px) 145px, 215px" width="600" height="900" loading="lazy" alt=""><span class="lamplight"></span></span></a>
-</div></section>
-
-<section class="alt" id="books" aria-labelledby="books-h">
-<div class="w">
-
-<h2 id="books-h">Look inside the books</h2>
-<div class="shelf"><article class="book" id="book-landlord">
-<div class="cover-space"><img src="/assets/deedwell/landlord.webp" srcset="/assets/deedwell/landlord-shelf.webp 230w, /assets/deedwell/landlord.webp 420w" sizes="(max-width:690px) 140px, 200px" alt="Cover of Deedwell's featured book for landlords" width="420" height="548" loading="lazy"></div>
-<div>
-<p class="k">For landlords</p>
-<h3>Rental Property Record Book</h3>
-<p>Follow a filled-in month, then use the same layout for your own rental records.</p>
-<div class="links">
-<a href="/rental-property-record-book/#worked-month">See a worked month</a>
-<a href="/rental-property-record-book/">Book details</a>
-<a href="https://www.amazon.com/dp/B0HBP9DKY4?maas=maas_adg_9E1DA2B3804415A150593C7F4A15EFE4_afap_abs&amp;ref_=aa_maas&amp;tag=maas">Buy on Amazon<span class="skip"> (landlord edition)</span></a>
-</div>
-</div>
-</article>
-<article class="book" id="book-host">
-<div class="cover-space"><img src="/assets/deedwell/cabin.webp" srcset="/assets/deedwell/cabin-shelf.webp 275w, /assets/deedwell/cabin.webp 420w" sizes="(max-width:690px) 185px, 260px" alt="Cover of Deedwell's featured book for vacation rental hosts" width="420" height="420" loading="lazy"></div>
-<div>
-<p class="k">For vacation rental hosts</p>
-<h3>Cabin Guest Book</h3>
-<p>See the page guests can fill in before they hand the cabin keys back.</p>
-<div class="links">
-<a href="/assets/books/cabin-guest-entry.jpg">See a guest entry</a>
-<a href="https://www.amazon.com/dp/B0HPH7N2VN?maas=maas_adg_9E1DA2B3804415A150593C7F4A15EFE4_afap_abs&amp;ref_=aa_maas&amp;tag=maas">Buy on Amazon<span class="skip"> (host edition)</span></a>
-</div>
-</div>
-</article></div>
-</div>
-</section>
-<section class="cat" aria-labelledby="cat-h">
-<div class="w">
-
-<h2 id="cat-h">Explore the Deedwell catalog</h2>
-<a class="btn p" href="https://deedwell.co/books/">Open the catalog</a>
-</div>
-</section>
-</main>
-<footer>
-<div class="w">
-<p><a href="https://deedwell.co/checklist/">Landlord checklist</a> <a href="https://deedwell.co/host/">Host checklist</a> <a href="/business/">Bulk copies</a> <a href="/updates/">Updates</a> <a href="https://deedwell.co/privacy.html">Privacy</a></p>
-</div>
-<div class="publisher-note">Deedwell is a publishing brand of Cedarstone Ventures LLC. <a href="/terms.html">Terms of use</a> · <a href="mailto:info@cedarstonellc.com">Contact</a></div>
-</footer>
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "478e11c5d4574ad4b70f275d35088b7d"}'></script>
+<body>
+  <main>
+    <h1>This site has been retired.</h1>
+    <p>This domain is no longer active.</p>
+  </main>
 </body>
 </html>
